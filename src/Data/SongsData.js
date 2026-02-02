@@ -1,0 +1,32 @@
+export const songsData = [
+  {
+    id: 1,
+    title: "Jana Nayagan",
+    poster: "/assets/Jananayagan4k.jpg",
+    artist: "Vijay, Pooja Hegde",
+    music: "Anirudh Ravichander",
+    director: "H. Vinoth",
+    audio128: "1765782742797-Thalapathy Kacheri.mp3",
+    audio320: "1765782743015-Thalapathy Kacheri.mp3",
+  },
+  {
+    id: 2,
+    title: "Karuppu",
+    poster: "/assets/Karuppu4k.avif",
+    artist: "Suriya, Trisha",
+    music: "Sai Abyankar",
+    director: "RJB",
+    audio128: "karuppu-128.mp3",
+    audio320: "karuppu-320.mp3",
+  },
+  {
+    id: 3,
+    title: "Jailer 2",
+    poster: "/assets/Jailer4k.jpg",
+    artist: "Rajinikanth",
+    music: "Anirudh Ravichander",
+    director: "Nelson",
+    audio128: "jailer-128.mp3",
+    audio320: "jailer-320.mp3",
+  },
+];
